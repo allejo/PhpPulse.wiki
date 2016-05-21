@@ -2,6 +2,4 @@
 
 Welcome to the PhpPulse wiki!
 
-This wiki hasn't been started yet, but it will as I finish writing more functionality. Stay tuned.
-
 This is a third-party library and is not affiliated with DaPulse.
